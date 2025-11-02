@@ -1,0 +1,3 @@
+/* assets/css/styles.css */
+.table td, .table th { vertical-align: middle; }
+.task-done { text-decoration: line-through; color: #6c757d; }
